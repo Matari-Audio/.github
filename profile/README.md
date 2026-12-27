@@ -15,7 +15,7 @@
   <a href="https://www.kvraudio.com/developer/matari-audio"><img src="https://img.shields.io/badge/KVR_Audio-Matari_Audio-252525?style=flat-square&colorA=1b1b1b" alt="KVR Audio Developer"></a>
 </p>
 
-> **Holiday gift — [KORRELATE 1.0.1](https://matari-audio.com/korrelate) is FREE through January 9, 2027** (regular `$39` perpetual). *Spectrally correct your mix.*
+> **Holiday gift — [KORRELATE 1.0.1](https://matari-audio.com/korrelate) is FREE through January 9, 2027** (`$39` launch price Jan 10–24 · `$59` regular after). *Spectrally correct your mix.*
 
 ### Plugins
 
@@ -27,7 +27,7 @@
 </td>
 <td width="50%" valign="top">
 <a href="https://matari-audio.com/korrelate"><img src="./assets/korrelate.webp" alt="KORRELATE spectral stereo correlation meter and corrector" width="100%"></a><br>
-<strong><a href="https://matari-audio.com/korrelate">KORRELATE</a></strong> (<code>v1.0.1</code> · <strong>FREE through Jan 9, 2027</strong> · reg. <code>$39</code>) — <em>Spectrally correct your mix.</em> <code>+1/0/-1</code> spectral stereo correlation meter &amp; corrector with Channels view, 0 ms Align, and 4 phase modes (Dynamic, Hybrid, Linear, FFT). AUv2 · VST3 · CLAP.
+<strong><a href="https://matari-audio.com/korrelate">KORRELATE</a></strong> (<code>v1.0.1</code> · <strong>FREE through Jan 9, 2027</strong> · <code>$39</code> launch Jan 10–24 · <code>$59</code> regular) — <em>Spectrally correct your mix.</em> <code>+1/0/-1</code> spectral stereo correlation meter &amp; corrector with Channels view, 0 ms Align, and 4 phase modes (Dynamic, Hybrid, Linear, FFT). AUv2 · VST3 · CLAP.
 </td>
 </tr>
 <tr>
